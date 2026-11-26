@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import StoreNavigation from '../components/StoreNavigation.astro';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog');
@@ -46,7 +47,7 @@ const ogImage = post.data.image?.url || `${siteBase}/wp-content/uploads/2026/04/
     "mainEntityOfPage": { "@type": "WebPage", "@id": canonicalUrl }
   })} />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@600;700&family=Cormorant+Garamond:wght@600&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <style is:global>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: 'Nunito Sans', sans-serif; background: #f7f3ee; color: #513832; }
@@ -76,6 +77,7 @@ const ogImage = post.data.image?.url || `${siteBase}/wp-content/uploads/2026/04/
   </style>
 </head>
 <body>
+  <StoreNavigation />
   <header>
     <a href="/blog/">← Journal</a>
     <a class="brand" href="https://puresen.com">puresen</a>

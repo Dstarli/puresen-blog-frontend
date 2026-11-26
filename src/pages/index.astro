@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import StoreNavigation from '../components/StoreNavigation.astro';
 const posts = (await getCollection('blog')).sort((a, b) =>
   new Date(b.data.pubDate).getTime() - new Date(a.data.pubDate).getTime()
 );
@@ -14,7 +15,7 @@ const posts = (await getCollection('blog')).sort((a, b) =>
   <link rel="canonical" href="https://puresen.com/blog/" />
   <link rel="icon" href="https://puresen.com/wp-content/uploads/2026/04/puresen-favicon-512.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@600;700&family=Cormorant+Garamond:wght@600&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: 'Nunito Sans', sans-serif; background: #f7f3ee; color: #513832; }
@@ -43,6 +44,7 @@ const posts = (await getCollection('blog')).sort((a, b) =>
   </style>
 </head>
 <body>
+  <StoreNavigation />
   <header>
     <h1><a href="https://puresen.com">puresen</a></h1>
     <span>/ Journal</span>
