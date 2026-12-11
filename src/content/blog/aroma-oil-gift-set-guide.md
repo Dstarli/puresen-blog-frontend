@@ -13,42 +13,13 @@ tags: ["aroma oil gift set", "scent gifts", "puresen"]
 
 <p>An aroma oil gift set is easier to choose when you begin with the recipient's scent mood instead of trying to guess one perfect fragrance. Choose the 2-bottle duo for a smaller gift or the complete 3-bottle set for a wider scent wardrobe.</p>
 
-<p>Puresen currently offers two curated gift-set stories, each with 2-bottle and 3-bottle sizes. Every bottle is a full-size 15 ml aroma oil for scent use in compatible aroma accessories. This guide compares the sets by atmosphere, room, and gifting style so you can choose with more confidence.</p>
+<h2>Start with the gift-box style, then choose the bottles</h2>
 
-<h2>Choose Discovery for a bright, varied scent wardrobe</h2>
+<p><a href="https://puresen.com/product/puresen-discovery-trio-aroma-oil-gift-set/">Discovery</a> and <a href="https://puresen.com/product/garden-at-dusk-trio-aroma-oil-gift-set/">Garden at Dusk</a> are two PureSen gift-box styles. On either product page, choose two or three 15 ml bottles and select a scent for each bottle from the options shown. The box style does not lock you into a fixed scent combination.</p>
 
-<p>The <a href="https://puresen.com/product/puresen-discovery-trio-aroma-oil-gift-set/">Puresen Discovery Aroma Oil Gift Set</a> moves from soft floral to cool mint to bright citrus-green. The 2-bottle option includes Lavender Dream and Peppermint Bliss. The 3-bottle option adds Lemongrass Daydream for the broadest introduction to the Puresen scent library.</p>
+<h2>Use scent mood as a starting point</h2>
 
-<ul>
-<li><strong>Lavender Dream:</strong> soft lavender with a gentle floral finish, suited to quiet corners and slower evening rooms.</li>
-<li><strong>Peppermint Bliss:</strong> cool peppermint with a clean mint finish, suited to work corners, entryways, and daytime spaces.</li>
-<li><strong>Lemongrass Daydream:</strong> bright citrus-green lemongrass, suited to kitchens, entryways, and fresh daytime rooms.</li>
-</ul>
-
-<p>Choose this set for someone who likes variety, is new to aroma oils, or would enjoy comparing clearly different scent families. The floral pink box also gives the set a cheerful, ready-to-gift presence.</p>
-
-<h2>Choose Garden at Dusk for a softer botanical story</h2>
-
-<p>The <a href="https://puresen.com/product/garden-at-dusk-trio-aroma-oil-gift-set/">Garden at Dusk Aroma Oil Gift Set</a> stays within a softer garden-inspired palette. The 2-bottle option pairs Rose Geranium with Eucalyptus. The 3-bottle option adds Lavender Dream for a quieter evening finish.</p>
-
-<ul>
-<li><strong>Rose Geranium:</strong> a soft floral garden scent for bedrooms, dressing areas, and thoughtful gifts.</li>
-<li><strong>Eucalyptus:</strong> an airy green scent for entryways, work corners, and freshly reset rooms.</li>
-<li><strong>Lavender Dream:</strong> soft lavender with a gentle floral finish for quiet corners and slower evening rooms.</li>
-</ul>
-
-<p>Choose this set for someone who prefers botanical and garden-inspired scents, or when you want the gift to feel soft, understated, and a little more atmospheric.</p>
-
-<h2>Discovery vs. Garden at Dusk</h2>
-
-<ul>
-<li><strong>Best first Puresen set:</strong> Discovery, because its scent directions are deliberately different.</li>
-<li><strong>Best for a garden-scent fan:</strong> Garden at Dusk, because every size shares a floral-green thread.</li>
-<li><strong>Best for a smaller gift:</strong> Choose 2 bottles for a focused pairing at a lower price.</li>
-<li><strong>Best for more variety:</strong> Choose 3 bottles for the complete scent story.</li>
-</ul>
-
-<p>There is no single "best" set for everyone. First choose Discovery for contrast or Garden at Dusk for a coordinated botanical mood. Then choose 2 bottles for a focused duo or 3 bottles for the complete set.</p>
+<p>For a varied gift, consider a floral, mint and citrus-green selection. For a softer botanical direction, compare Lavender Dream, Rose Geranium and Eucalyptus. These are suggestions; your selections in the gift builder determine the bottles in your order.</p>
 
 <h2>How to make the gift feel more personal</h2>
 
@@ -58,14 +29,14 @@ tags: ["aroma oil gift set", "scent gifts", "puresen"]
 
 <h2>Frequently asked questions</h2>
 
-<h3>How many bottles are in each Puresen gift set?</h3>
-<p>Each gift-set page offers two sizes: 2 x 15 ml bottles (30 ml total) or 3 x 15 ml bottles (45 ml total). The product selector lists the exact scents included in each size.</p>
+<h3>How many bottles are in a gift set?</h3>
+<p>Choose two 15 ml bottles (30 ml total) or three 15 ml bottles (45 ml total), then select each scent on the product page. Check the builder summary before adding your gift to the cart.</p>
 
 <h3>Can the oils be applied to skin?</h3>
 <p>No. Puresen aroma oils are for scent use only. Do not ingest them or apply them to skin. Follow the instructions for the compatible aroma accessory you plan to use.</p>
 
 <h3>Which set should I choose when I do not know their favorite scent?</h3>
-<p>Discovery is the simpler starting point because it spans floral, mint, and—at the 3-bottle size—citrus-green directions. If you already know they prefer garden and botanical scents, Garden at Dusk offers a more connected scent story.</p>
+<p>Choose a box style, then compare the scent options shown in its builder. Floral, mint and citrus-green options give you a starting point. You can check each selection before adding the gift to your cart.</p>
 
 <div class="ps-caution">
 <h3>Caution</h3>
